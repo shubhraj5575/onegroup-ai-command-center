@@ -1,0 +1,155 @@
+{
+  "cities": {
+    "Gurugram": {
+      "avg_price_psf": 19500,
+      "yoy_growth": 15.0,
+      "demand_index": 95,
+      "inventory_months": 7,
+      "top_competitors": ["DLF", "Godrej Properties", "Sobha Ltd", "M3M", "Central Park", "Ganga Realty", "Signature Global", "Elan", "Smartworld"],
+      "micro_markets": {
+        "Sector 48 / Sohna Road": {"avg_price": 15500, "trend": "rising", "growth": 12},
+        "Golf Course Road": {"avg_price": 30000, "trend": "stable", "growth": 8},
+        "Dwarka Expressway": {"avg_price": 19100, "trend": "rising", "growth": 20},
+        "New Gurugram (Sec 80-95)": {"avg_price": 14000, "trend": "rising", "growth": 30},
+        "SPR (Southern Peripheral Road)": {"avg_price": 6000, "trend": "rising", "growth": 18}
+      },
+      "infrastructure": [
+        "Dwarka Expressway (fully operational - IGI Airport in 20-25 mins)",
+        "Delhi-Mumbai Expressway (boosting Sohna & New Gurugram)",
+        "Metro Phase 4 Extension (expected late 2026 - HUDA City to Cyber City)",
+        "KMP Expressway (Kundli-Manesar-Palwal)",
+        "SPR Widening",
+        "Global City Project by GMDA"
+      ],
+      "quarterly_trend": [
+        {"quarter": "Q1 2025", "avg_price": 16500, "transactions": 4200},
+        {"quarter": "Q2 2025", "avg_price": 17200, "transactions": 4500},
+        {"quarter": "Q3 2025", "avg_price": 18000, "transactions": 4100},
+        {"quarter": "Q4 2025", "avg_price": 18800, "transactions": 4800},
+        {"quarter": "Q1 2026", "avg_price": 19500, "transactions": 5100}
+      ],
+      "outlook": "Gurugram prices have surged 160% since 2019 (Rs 7,500 to Rs 19,500/sqft). Dwarka Expressway completion is driving 15-20% appreciation in connected sectors. Luxury/ultra-luxury segment projected to grow 8-12% annually through 2030. Sector 48 (The Saavira location) benefits from Sohna Road corridor which saw 74% cumulative growth since 2021. 250+ Fortune 500 companies, 3rd highest per-capita income in India.",
+      "rental_yield": "2.7% - 6% (prime spots)",
+      "key_stat": "160% price appreciation since 2019"
+    },
+    "Mohali": {
+      "avg_price_psf": 6100,
+      "yoy_growth": 14.1,
+      "demand_index": 78,
+      "inventory_months": 12,
+      "top_competitors": ["JLPL Group", "Emaar India", "SBP Group", "TDI Infratech", "Gillco Group", "Wave Infratech", "Motia Group", "Omaxe"],
+      "micro_markets": {
+        "Airport Road": {"avg_price": 8575, "trend": "rising", "growth": 39},
+        "Aerocity": {"avg_price": 13250, "trend": "rising", "growth": 40},
+        "Sector 91 (Near Clermont)": {"avg_price": 6950, "trend": "rising", "growth": 6},
+        "Sector 98-99 (ONE City area)": {"avg_price": 8000, "trend": "rising", "growth": 36},
+        "Kharar-Landran Road": {"avg_price": 4825, "trend": "rising", "growth": 14},
+        "IT City (Sec 82-83A)": {"avg_price": 8200, "trend": "stable", "growth": 10}
+      },
+      "infrastructure": [
+        "Tricity Metro Project (Rs 10,570 Cr - 89 km, Phase 1: 2027-2037)",
+        "Shaheed Bhagat Singh Airport Expansion (10M passengers by late 2025)",
+        "IT City Phase 2 (40,000 additional jobs projected by 2026)",
+        "Aerotropolis Project (5,500 acres approved)",
+        "GMADA Development Projects"
+      ],
+      "quarterly_trend": [
+        {"quarter": "Q1 2025", "avg_price": 5200, "transactions": 2800},
+        {"quarter": "Q2 2025", "avg_price": 5500, "transactions": 3100},
+        {"quarter": "Q3 2025", "avg_price": 5800, "transactions": 2900},
+        {"quarter": "Q4 2025", "avg_price": 5950, "transactions": 3200},
+        {"quarter": "Q1 2026", "avg_price": 6100, "transactions": 3400}
+      ],
+      "outlook": "Mohali is Punjab's fastest-growing market with Knight Frank projecting 15-20% price rise. Airport Road/Aerocity corridor leads with 39-40% YoY growth. Sectors 98-109 have seen 100%+ appreciation in 3 years driven by airport expansion and Aerotropolis. ONE Group has invested Rs 1,200 Cr+ in Mohali with presence across price segments. Metro announcement expected to boost prices 20-30% near planned stations. IT City supports 15,000+ jobs with 8-12% rental yields.",
+      "rental_yield": "3% - 12% (IT City)",
+      "key_stat": "Sectors 98-109: 100%+ appreciation in 3 years"
+    },
+    "Rohtak": {
+      "avg_price_psf": 10018,
+      "yoy_growth": 13.0,
+      "demand_index": 62,
+      "inventory_months": 18,
+      "top_competitors": ["Omaxe Ltd", "Forteasia", "HL Group", "JOP Group", "Suncity Projects"],
+      "micro_markets": {
+        "Sector 27 (Delhi Road)": {"avg_price": 7800, "trend": "stable", "growth": -1},
+        "Sector 37 (NH-71A)": {"avg_price": 5667, "trend": "rising", "growth": 15},
+        "Gohana Road (NH-71A)": {"avg_price": 4500, "trend": "rising", "growth": 10}
+      },
+      "infrastructure": [
+        "Delhi-Rohtak Rapid Rail NAMO Corridor (approved 2025)",
+        "NH-10 (Delhi-Rohtak Highway)",
+        "KMP Expressway connectivity",
+        "MD University & PGI Rohtak anchor institutions"
+      ],
+      "quarterly_trend": [
+        {"quarter": "Q1 2025", "avg_price": 8500, "transactions": 1200},
+        {"quarter": "Q2 2025", "avg_price": 8800, "transactions": 1100},
+        {"quarter": "Q3 2025", "avg_price": 9200, "transactions": 1300},
+        {"quarter": "Q4 2025", "avg_price": 9600, "transactions": 1400},
+        {"quarter": "Q1 2026", "avg_price": 10018, "transactions": 1500}
+      ],
+      "outlook": "Rohtak housing market grew 13% YoY to Rs 12.8 Billion in 2024. Average home value is Rs 36 Lakh. The approved Delhi-Rohtak Rapid Rail NAMO Corridor will be a game-changer for connectivity. ONE Group's completed ONE City Sector 37 has 300+ families and plots appreciated 30%+ in the past year. Median days on market: 93 days with 2,847 active listings.",
+      "rental_yield": "2.5% - 4%",
+      "key_stat": "ONE City plots appreciated 30%+ in past year"
+    },
+    "Bhiwadi": {
+      "avg_price_psf": 2750,
+      "yoy_growth": 10.0,
+      "demand_index": 55,
+      "inventory_months": 22,
+      "top_competitors": ["Ashiana Housing (16 projects)", "Omaxe", "Genesis", "Kajaria", "MVL"],
+      "micro_markets": {
+        "Alwar Bypass Road": {"avg_price": 2750, "trend": "rising", "growth": 10},
+        "Sector 24": {"avg_price": 6000, "trend": "rising", "growth": 32},
+        "Sector 39": {"avg_price": 3500, "trend": "rising", "growth": 8},
+        "Sector 41 (Anand Lok area)": {"avg_price": 2600, "trend": "stable", "growth": 5}
+      },
+      "infrastructure": [
+        "NH-8 connectivity (Delhi 70 km, Gurgaon 40 km)",
+        "Delhi-Mumbai Industrial Corridor (DMIC) influence zone",
+        "RIICO Industrial Area (Honda, Saint Gobain, Jaguar, BKT Tyres)",
+        "50 mins from Hero Honda Chowk, 70-90 mins from IGI Airport"
+      ],
+      "quarterly_trend": [
+        {"quarter": "Q1 2025", "avg_price": 2400, "transactions": 800},
+        {"quarter": "Q2 2025", "avg_price": 2500, "transactions": 850},
+        {"quarter": "Q3 2025", "avg_price": 2600, "transactions": 900},
+        {"quarter": "Q4 2025", "avg_price": 2700, "transactions": 950},
+        {"quarter": "Q1 2026", "avg_price": 2750, "transactions": 1000}
+      ],
+      "outlook": "Bhiwadi has 200+ residential projects with affordable entry at Rs 23 Lakh. The RIICO industrial area with Honda, Saint Gobain, Jaguar, and BKT drives consistent demand. Alwar Bypass Road saw 10% YoY appreciation (12.2% over 3 years). Sector 24 surged 31.9% in one year. ONE Group's Anand Lok (476 units, CM Jan Awas Yojana) is fully delivered with EMIs starting Rs 7,215/month - the most affordable entry point in the portfolio.",
+      "rental_yield": "3% - 5%",
+      "key_stat": "Sector 24 surged 31.9% in one year"
+    },
+    "Bahadurgarh": {
+      "avg_price_psf": 5000,
+      "yoy_growth": 16.3,
+      "demand_index": 72,
+      "inventory_months": 14,
+      "top_competitors": ["Tata Value Homes", "Omaxe", "KLJ Developers", "Royal Green Realty", "HL Group"],
+      "micro_markets": {
+        "Sector 37 (Metro Belt)": {"avg_price": 7925, "trend": "rising", "growth": 36},
+        "Sector 15 (Developed)": {"avg_price": 3550, "trend": "rising", "growth": 12},
+        "Sector 40 (Premium)": {"avg_price": 6500, "trend": "rising", "growth": 18},
+        "Sector 42 (ONE City area)": {"avg_price": 5000, "trend": "rising", "growth": 15}
+      },
+      "infrastructure": [
+        "Delhi Metro Green Line Extension (operational to Bahadurgarh)",
+        "Delhi-Rohtak Rapid Rail NAMO Corridor (approved 2025)",
+        "Urban Extension Road-II (UER-II) under development",
+        "KMP Expressway connectivity",
+        "NH-44 proximity, 50 mins from IGI Airport"
+      ],
+      "quarterly_trend": [
+        {"quarter": "Q1 2025", "avg_price": 3900, "transactions": 1500},
+        {"quarter": "Q2 2025", "avg_price": 4200, "transactions": 1600},
+        {"quarter": "Q3 2025", "avg_price": 4500, "transactions": 1700},
+        {"quarter": "Q4 2025", "avg_price": 4800, "transactions": 1800},
+        {"quarter": "Q1 2026", "avg_price": 5000, "transactions": 1900}
+      ],
+      "outlook": "Bahadurgarh is NCR's fastest-appreciating Tier-2 market. Housing market grew 13% YoY with demand surging 30%+ in new areas. Sector 37 saw 36.4% appreciation in 1 year and 96.6% over a decade. The operational Delhi Metro and upcoming NAMO Rapid Rail corridor are primary catalysts. City is estimated 3-5 years behind Gurgaon, implying significant upside. ONE City Bahadurgarh was completed in a record 18 months. Forecasted 50% appreciation potential in coming years.",
+      "rental_yield": "3% - 5%",
+      "key_stat": "Sector 37: 96.6% appreciation over a decade"
+    }
+  }
+}
