@@ -21,6 +21,12 @@ app.include_router(reports.router, prefix="/api")
 
 @app.get("/api/health")
 async def health():
-    return {"status": "ok", "service": "OneGroup AI Command Center"}
+    from backend.config import GEMINI_API_KEY, GROQ_API_KEY
+    return {
+        "status": "ok",
+        "service": "OneGroup AI Command Center",
+        "gemini_key_set": bool(GEMINI_API_KEY),
+        "groq_key_set": bool(GROQ_API_KEY)
+    }
 
 app.mount("/", StaticFiles(directory="frontend", html=True), name="frontend")
